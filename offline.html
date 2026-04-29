@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1c241e">
+    <title>LevelUp Offline</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Avenir Next", "Segoe UI", sans-serif;
+        background: #f6f1e8;
+        color: #1c241e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(circle at top left, rgba(243, 201, 105, 0.42), transparent 30%),
+          radial-gradient(circle at bottom right, rgba(28, 124, 84, 0.12), transparent 28%),
+          linear-gradient(180deg, #faf5ec 0%, #f6f1e8 100%);
+      }
+
+      main {
+        width: min(100%, 480px);
+        padding: 28px;
+        border-radius: 28px;
+        background: rgba(255, 252, 246, 0.92);
+        box-shadow: 0 24px 60px rgba(33, 44, 33, 0.12);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-family: Georgia, serif;
+        font-size: clamp(2rem, 8vw, 3rem);
+        line-height: 0.98;
+      }
+
+      p {
+        margin: 0 0 16px;
+        color: #687166;
+        line-height: 1.5;
+      }
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 18px;
+        border-radius: 999px;
+        background: #1c241e;
+        color: #fff9ef;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You&apos;re offline.</h1>
+      <p>LevelUp needs a connection to load fresh data. Once you&apos;re back online, reopen the app.</p>
+      <a href="./">Try again</a>
+    </main>
+  </body>
+  </html>
